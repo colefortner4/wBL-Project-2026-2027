@@ -1,22 +1,31 @@
+## Development Priority 1
+* **Priority:** Add interactive checkboxes and clean basic styling to `index.html`.
+* **Why it mattered:** Plain bullet points could not be checked off during a shift, and unstyled text was harder to scan quickly.
 
+## Development Priority 1 Progress
+* **Completed:** Added `<input type="checkbox">` toggles and clean spacing/typography to `index.html`.
+* **Still needs attention:** Adding a reset button or saving checked state across page reloads, plus expanding the task list.
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Shift & Task Tracker</title>
-</head>
-<body>
-  <h1>Restaurant Shift Checklist</h1>
-  <h2>Opening Tasks</h2>
-  <ul>
-    <li>Check POS terminals and verify starting drawer</li>
-    <li>Prep front-of-house stations and restock supplies</li>
-  </ul>
-  <h2>Closing Tasks</h2>
-  <ul>
-    <li>Wipe down counters and sanitize tables</li>
-    <li>Complete end-of-day POS report</li>
-  </ul>
-</body>
-</html>
+## Feedback Plan 2
+* **Target area:** The layout and checklist structure of `index.html`.
+* **Question asked:** "Does this checklist format make sense for daily opening and closing shifts, and what would make it easier to use on shift?"
+
+## Feedback 2
+* **Feedback received:** A reviewer noted that while splitting Opening and Closing tasks is clear, plain text without checkboxes is harder to track as tasks get done, and keeping the layout uncluttered helps on a busy shift.
+
+## Feedback Decision 2
+* **Decision:** Use part of the feedback now (add checkboxes and clean spacing) and save extra features like a reset button for later.
+* **Why:** Checkboxes solve the biggest usability issue right away without overcomplicating the page before it is tested further.
+
+## Revision 2
+* **Change made:** Updated `index.html` with clickable checkboxes for every opening and closing item and added basic CSS styling (`font-family`, spacing, and section dividers).
+* **How it improved the project:** Staff or testers can now check off items interactively, and the grouped sections are easier to read at a glance.
+
+## Progress & Timeline Check 1
+* **Progress & timeline review:** Stage 1 structure and Stage 2 interactive checklist basics are in place, and the current timeline remains realistic without needing major milestone changes.
+* **Next priority:** Test the checklist flow and plan optional enhancements (such as resetting checks or adding shift notes).
+* **Updated Tasks:**
+  * [x] Add interactive checkboxes to opening and closing tasks
+  * [x] Add basic styling to improve readability
+  * [ ] Add a button or option to clear/reset checked boxes
+  * [ ] Review checklist items for additional shift details
