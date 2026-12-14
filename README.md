@@ -31,7 +31,7 @@
 * [x] Create `wBL-Project-2026-2027` repository and invite `srachal674`
 * [x] Complete Development Stage 1 (Core HTML structure & shift lists)
 * [ ] Complete Development Stage 2 (Add CSS styling and interactive checkboxes)
-* [ ] ## Learning Need 1
+## Learning Need 1
 * **Need:** Learn how to add a simple JavaScript reset button so staff can clear all checked shift boxes at once instead of unchecking each box one by one.
 * **Resource used:** MDN Web Docs (`querySelectorAll` and `addEventListener` guides) and W3Schools HTML/JavaScript checkbox examples.
 * **What I learned:** Using `document.querySelectorAll('input[type="checkbox"]')` lets me select every checkbox on the page and loop through them to set `checkbox.checked = false` when a button is clicked.
@@ -45,3 +45,4 @@
 * [x] Add interactive checkboxes to opening and closing tasks
 * [x] Add basic CSS styling for readability
 * [x] Add a button to reset/clear checked boxes
+* [ ] Save checked task states with `localStorage` and expand shift checklist items
